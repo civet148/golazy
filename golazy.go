@@ -11,9 +11,9 @@ import (
 )
 
 var (
-	Version     = "v1.9.2"
+	Version     = "v1.9.3"
 	ProgramName = "golazy"
-	BuildTime   = "2026-11-11"
+	BuildTime   = "2026-11-26"
 	GitCommit   = "<N/A>"
 )
 

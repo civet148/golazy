@@ -1,5 +1,5 @@
 # 创建数据目录
-mkdir -p mysql_data mysql_logs
+mkdir -p mysql_data mysql_logs mysql_conf
 
 # 删除已运行容器
 docker rm -f mysql 2>/dev/null
